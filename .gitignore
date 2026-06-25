@@ -1,0 +1,11 @@
+.env
+*.log
+
+# Docker / local data
+data/
+tmp/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
