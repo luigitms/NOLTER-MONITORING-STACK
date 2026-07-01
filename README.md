@@ -169,6 +169,35 @@ Prometheus est exposé sur le port **9096** côté machine locale, tout en resta
 
 ---
 
+## Aperçu de la stack
+
+### Dashboard Grafana
+
+![Dashboard Grafana](docs/assets/grafana-dashboard.png)
+
+### Targets Prometheus
+
+![Targets Prometheus](docs/assets/prometheus-targets.png)
+
+### Règles d’alertes Prometheus
+
+![Alertes Prometheus](docs/assets/prometheus-alerts.png)
+![Alertes Prometheus](docs/assets/prometheus-alerts-down.png)
+
+### Métriques Node Exporter
+
+![Node Exporter](docs/assets/node-exporter-metrics.png)
+
+### cAdvisor
+
+![cAdvisor](docs/assets/cadvisor-overview.png)
+
+### Service de démonstration Nginx
+
+![Demo Web](docs/assets/demo-web.png)
+
+---
+
 ## Identifiants Grafana
 
 Par défaut, les identifiants sont définis dans le fichier `.env`.
@@ -191,7 +220,7 @@ Seul le fichier `.env.example` est versionné afin de fournir un exemple de conf
 Ouvrir Prometheus :
 
 ```text
-http://localhost:9096
+http://localhost:9090
 ```
 
 Aller dans :
