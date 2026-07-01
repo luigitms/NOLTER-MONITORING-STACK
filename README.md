@@ -156,7 +156,7 @@ docker compose ps
 | Service | URL |
 |---|---|
 | Grafana | http://localhost:3003 |
-| Prometheus | http://localhost:9096 |
+| Prometheus | http://localhost:9090 |
 | Alertmanager | http://localhost:9093 |
 | Node Exporter | http://localhost:9100 |
 | cAdvisor | http://localhost:8080 |
@@ -165,7 +165,7 @@ docker compose ps
 
 Grafana est exposé sur le port **3003** afin d’éviter les conflits avec d’autres services locaux comme Open WebUI.
 
-Prometheus est exposé sur le port **9096** côté machine locale, tout en restant accessible sur le port **9090** à l’intérieur du réseau Docker.
+Prometheus est exposé sur le port **9090** côté machine locale, tout en restant accessible sur le port **9090** à l’intérieur du réseau Docker.
 
 ---
 
@@ -183,6 +183,10 @@ Prometheus est exposé sur le port **9096** côté machine locale, tout en resta
 
 ![Alertes Prometheus](docs/assets/prometheus-alerts.png)
 ![Alertes Prometheus](docs/assets/prometheus-alerts-down.png)
+
+### Alerte visible dans Alertmanager
+
+![Alertmanager](docs/assets/alertmanager-firing.png)
 
 ### Métriques Node Exporter
 
